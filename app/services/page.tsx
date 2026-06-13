@@ -13,8 +13,21 @@ const iconMap = {
 };
 
 export const metadata: Metadata = {
-  title: 'Services | Revoltech',
-  description: 'Découvrez les services de Revoltech autour de la transformation digitale, de l’IA, du cloud et de la cybersécurité.'
+  title: 'Services',
+  description: 'Découvrez les services de Revoltech autour de la transformation digitale, de l’IA, du cloud et de la cybersécurité.',
+  alternates: {
+    canonical: 'https://revoltech.fr/services'
+  },
+  openGraph: {
+    title: 'Services | Revoltech',
+    description: 'Découvrez les services de Revoltech autour de la transformation digitale, de l’IA, du cloud et de la cybersécurité.',
+    url: 'https://revoltech.fr/services',
+    type: 'website'
+  },
+  twitter: {
+    title: 'Services | Revoltech',
+    description: 'Découvrez les services de Revoltech autour de la transformation digitale, de l’IA, du cloud et de la cybersécurité.'
+  }
 };
 
 export default function ServicesPage() {

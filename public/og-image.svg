@@ -1,0 +1,15 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" rx="40" fill="#0F172A"/>
+  <rect x="72" y="72" width="1056" height="486" rx="32" fill="url(#bg)"/>
+  <path d="M240 430L460 220L748 430H240Z" fill="white"/>
+  <path d="M306 430H570L460 300L306 430Z" fill="#C7D2FE"/>
+  <text x="180" y="180" fill="white" font-family="Arial, sans-serif" font-size="44" font-weight="700">Revoltech</text>
+  <text x="180" y="250" fill="#E2E8F0" font-family="Arial, sans-serif" font-size="72" font-weight="700">Transformation digitale, IA &amp; innovation</text>
+  <text x="180" y="330" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="34">Solutions technologiques sur mesure pour votre croissance</text>
+  <defs>
+    <linearGradient id="bg" x1="120" y1="120" x2="1040" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+</svg>

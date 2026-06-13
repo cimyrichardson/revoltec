@@ -3,8 +3,21 @@ import { Mail, MapPin, Phone, Send, Globe2 } from 'lucide-react';
 import ContactForm from '@/components/ContactForm';
 
 export const metadata: Metadata = {
-  title: 'Contact | Revoltech',
-  description: 'Contactez Revoltech pour discuter de votre projet de transformation digitale, IA ou solutions cloud.'
+  title: 'Contact',
+  description: 'Contactez Revoltech pour discuter de votre projet de transformation digitale, IA ou solutions cloud.',
+  alternates: {
+    canonical: 'https://revoltech.fr/contact'
+  },
+  openGraph: {
+    title: 'Contact | Revoltech',
+    description: 'Contactez Revoltech pour discuter de votre projet de transformation digitale, IA ou solutions cloud.',
+    url: 'https://revoltech.fr/contact',
+    type: 'website'
+  },
+  twitter: {
+    title: 'Contact | Revoltech',
+    description: 'Contactez Revoltech pour discuter de votre projet de transformation digitale, IA ou solutions cloud.'
+  }
 };
 
 export default function ContactPage() {

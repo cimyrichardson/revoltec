@@ -5,8 +5,21 @@ import Link from 'next/link';
 import { teamMembers } from '@/lib/content';
 
 export const metadata: Metadata = {
-  title: 'À propos | Revoltech',
-  description: 'Découvrez l’histoire, la mission et l’équipe fondatrice de Revoltech.'
+  title: 'À propos',
+  description: 'Découvrez l’histoire, la mission et l’équipe fondatrice de Revoltech.',
+  alternates: {
+    canonical: 'https://revoltech.fr/about'
+  },
+  openGraph: {
+    title: 'À propos | Revoltech',
+    description: 'Découvrez l’histoire, la mission et l’équipe fondatrice de Revoltech.',
+    url: 'https://revoltech.fr/about',
+    type: 'website'
+  },
+  twitter: {
+    title: 'À propos | Revoltech',
+    description: 'Découvrez l’histoire, la mission et l’équipe fondatrice de Revoltech.'
+  }
 };
 
 const timeline = [
